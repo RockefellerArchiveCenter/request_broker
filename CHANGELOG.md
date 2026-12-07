@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.1.8](https://github.com/RockefellerArchiveCenter/request_broker/compare/request-broker-v3.1.7...request-broker-v3.1.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([b034414](https://github.com/RockefellerArchiveCenter/request_broker/commit/b034414c4cc0772c28ceebf363730505e977547f))
+* **deps:** Scheduled dependency updates ([b034414](https://github.com/RockefellerArchiveCenter/request_broker/commit/b034414c4cc0772c28ceebf363730505e977547f))
+* **deps:** Scheduled dependency updates ([c61b39d](https://github.com/RockefellerArchiveCenter/request_broker/commit/c61b39db5ba5145199303fa35116f70b7ccd52fc))
+* **deps:** Scheduled dependency updates ([c61b39d](https://github.com/RockefellerArchiveCenter/request_broker/commit/c61b39db5ba5145199303fa35116f70b7ccd52fc))
+* **deps:** Scheduled dependency updates ([b5c0ff3](https://github.com/RockefellerArchiveCenter/request_broker/commit/b5c0ff37467d72a09a2fa603e6c9d1a379a41920))
+* revert pre-commit changes ([a5582a7](https://github.com/RockefellerArchiveCenter/request_broker/commit/a5582a7e4d37df6bd7df97a9ba85c294b5a7c1a4))
+
 ## [3.1.7](https://github.com/RockefellerArchiveCenter/request_broker/compare/request-broker-v3.1.6...request-broker-v3.1.7) (2026-11-02)
 
 
