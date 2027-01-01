@@ -2,7 +2,7 @@ archivessnake==0.10.1
     # via -r requirements.in
 asgiref==3.12.1
     # via django
-attrs==26.1.0
+attrs==26.2.0
     # via archivessnake
 boltons==26.2.0
     # via archivessnake
@@ -28,7 +28,7 @@ django4-cron==0.5.1
     # via -r requirements.in
 djangorestframework==3.17.2
     # via -r requirements.in
-idna==3.20
+idna==3.22
     # via
     #   requests
     #   yarl
@@ -46,7 +46,7 @@ psycopg2==2.9.13
     # via -r requirements.in
 pydantic==1.10.27
     # via inflect
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   archivessnake
     #   vcrpy
@@ -68,7 +68,7 @@ typing-extensions==4.16.0
     #   multidict
     #   pydantic
     #   structlog
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   requests
     #   vcrpy
